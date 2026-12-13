@@ -1,0 +1,13 @@
+{
+  "name": "blessedtools-profile",
+  "private": true,
+  "scripts": {
+    "assets": "node scripts/build-icons.cjs",
+    "header": "python scripts/build-header-svg.py",
+    "check": "node scripts/check.cjs"
+  },
+  "devDependencies": {
+    "lucide": "0.544.0",
+    "simple-icons": "16.41.0"
+  }
+}
