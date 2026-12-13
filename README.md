@@ -3,7 +3,7 @@
     <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="assets/header-mobile-static.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-static.svg">
     <source media="(max-width: 1011px)" srcset="assets/header-mobile.svg">
-    <img src="assets/header.svg" width="1040" alt="Сергей Гайдайчук. Fullstack / Python разработчик. Веб-приложения, Telegram-боты и автоматизация.">
+    <img src="assets/header.svg" width="1040" alt="Blessed Projects. Fullstack / Python разработка. Веб-приложения, Telegram-боты и автоматизация.">
   </picture>
 </a>
 
@@ -95,5 +95,6 @@ Telegram-бот с историей полученных сообщений и �
 
 ---
 
+**Автор:** Сергей Гайдайчук<br>
 **Обсудить работу:** [@dev_blessed](https://t.me/dev_blessed) · [dev.blessed@yandex.com](mailto:dev.blessed@yandex.com)<br>
 **Резюме:** [Fullstack · PDF](https://blessedtools.github.io/cv/Sergey_Gaydaychuk_Fullstack_CV.pdf) · [Python · PDF](https://blessedtools.github.io/cv/Sergey_Gaydaychuk_Python_CV.pdf)

@@ -59,7 +59,7 @@ animation:route 6.5s linear infinite}
 
 def make(mobile=False):
     width, height = (640, 406) if mobile else (1040, 304)
-    title = "Сергей Гайдайчук. Fullstack / Python разработчик"
+    title = "Blessed Projects. Fullstack / Python разработка"
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
              f'viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
              f'<title id="title">{title}</title>',
@@ -67,8 +67,8 @@ def make(mobile=False):
              f'<style>{CSS}</style><rect width="100%" height="100%" fill="var(--bg)"/>']
     if mobile:
         parts += [text(24, 16, "Fullstack / Python", 25, "green", "Medium"),
-                  text(21, 64, "Сергей", 58, "fg", "SemiBold"),
-                  text(21, 127, "Гайдайчук", 58, "fg", "SemiBold"),
+                  text(21, 64, "Blessed", 58, "fg", "SemiBold"),
+                  text(21, 127, "Projects", 58, "fg", "SemiBold"),
                   text(24, 226, "Сайты, боты и автоматизация.", 25, "muted")]
         center = (513, 105, 54, "CodeXml", "green")
         nodes = [(594, 48, 34, "PanelsTopLeft", "blue"),
@@ -81,8 +81,8 @@ def make(mobile=False):
         for x, name, label, color in labels:
             parts += [icon(name, x, 310, 25, color), text(x, 343, label, 18, "fg", "Medium")]
     else:
-        parts += [text(32, 21, "Fullstack / Python разработчик", 23, "green", "Medium"),
-                  text(29, 65, "Сергей Гайдайчук", 58, "fg", "SemiBold"),
+        parts += [text(32, 21, "Fullstack / Python разработка", 23, "green", "Medium"),
+                  text(29, 65, "Blessed Projects", 58, "fg", "SemiBold"),
                   text(32, 159, "От задачи до работающего продукта.", 22, "muted")]
         center = (841, 106, 76, "CodeXml", "green")
         nodes = [(973, 47, 48, "PanelsTopLeft", "blue"),
